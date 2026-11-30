@@ -373,6 +373,14 @@
     }
   },
   {
+    "keys": ["super+alt+g", "super+alt+h"],
+    "command": "gs_diff",
+    "args": {
+      "current_file": true,
+      "in_cached_mode": true
+    }
+  },
+  {
     "keys": ["super+alt+g", "super+alt+i"],
     "command": "gs_inline_diff"
   },
