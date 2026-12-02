@@ -133,6 +133,7 @@ def render(code: str, h: str) -> str | None:
         proc = subprocess.run(
             [MMDC_PATH, "-i", src, "-o", tmp_out, "-b", "white", "-s", str(RENDER_SCALE), "-q"],
             capture_output=True,
+            check=False,
             text=True,
             timeout=MMDC_TIMEOUT,
             env=env,
@@ -197,9 +198,9 @@ class MermaidRenderCommand(sublime_plugin.TextCommand):
     def run(self, edit: sublime.Edit) -> None:
         blocks = find_blocks(self.view)
         if not blocks:
-            self.view.window().status_message("Mermaid: no mermaid code blocks found")
+            sublime.status_message("Mermaid: no mermaid code blocks found")
             return
-        self.view.window().status_message(f"Mermaid: rendering {len(blocks)} diagram(s)...")
+        sublime.status_message(f"Mermaid: rendering {len(blocks)} diagram(s)...")
         threading.Thread(target=worker, args=(self.view, blocks), daemon=True).start()
 
 

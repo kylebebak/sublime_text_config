@@ -1,0 +1,13 @@
+[environment]
+python-version = "3.14"
+extra-paths = [
+  # Parent of this repo, so relative imports like `from .utils` resolve
+  "..",
+  "/Applications/Sublime Text.app/Contents/MacOS/Lib/python314",
+  "~/Library/Application Support/Sublime Text/Packages",
+  "~/Library/Application Support/Sublime Text/Packages/TreeSitter/src/lib",
+]
+
+[rules]
+unused-ignore-comment = "error"
+incompatible-method-override = "ignore"

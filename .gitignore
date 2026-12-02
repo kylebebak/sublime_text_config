@@ -13,8 +13,8 @@
 !*.sublime-keymap
 !*.sublime-commands
 !*.sublime-theme
-!/pyrightconfig.template.json
 !/ruff.toml
+!/ty.toml
 !/pre-push
 
 # and these settings files
