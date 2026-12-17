@@ -1,5 +1,0 @@
-{
-  // Max table width in characters. Wider tables wrap cell text to fit.
-  // 0 never wraps; wide tables then extend past the viewport.
-  "table_wrap_width": 200,
-}

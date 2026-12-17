@@ -9,8 +9,7 @@ Commands:
 Mermaid PNGs are cached in MERMAID_CACHE_DIR as <md5 of block text>.png. db.json tracks last use per hash so the cache can be
 pruned to MERMAID_MAX_FILES (least recently used first). Tables are cheap to render, so they are not cached.
 
-Settings (MarkdownPreview.sublime-settings):
-  table_wrap_width   Max table width in characters; wider tables wrap cells. 0 never wraps.
+Tables wrap cells to the buffer's wrap width (phantoms are clipped there, not scrollable).
 """
 
 from __future__ import annotations
@@ -43,9 +42,8 @@ MMDC_TIMEOUT = 60
 MERMAID_MAX_WORKERS = 4  # concurrent mmdc processes (each launches its own Chrome)
 MERMAID_PHANTOM_KEY = "mermaid_preview"
 TABLE_PHANTOM_KEY = "markdown_preview_table"
-SETTINGS_FILE = "MarkdownPreview.sublime-settings"
-DEFAULT_TABLE_WRAP_WIDTH = 200
-MIN_COLUMN_WIDTH = 6
+MIN_COLUMN_WIDTH = 4
+TABLE_MARGIN = 2  # characters of the wrap width lost to the phantom's left inset
 DEBOUNCE_MS = 400
 
 FENCE_OPEN = re.compile(r"^\s*(`{3,}|~{3,})\s*mermaid\b.*$")
@@ -399,10 +397,25 @@ def table_html(rows_text: list[str], wrap_width: int) -> str:
     return '<body id="markdown-preview-table">' + TABLE_CSS + "".join(out) + "</body>"
 
 
+def table_wrap_limit(view: sublime.View) -> int:
+    """Max table width in characters; 0 means never wrap.
+
+    Phantoms are clipped at the wrap column when word wrap is on, so tables must fit in it.
+    Without word wrap the view scrolls horizontally, so tables can be as wide as they like.
+    """
+    settings = view.settings()
+    if not settings.get("word_wrap"):
+        return 0
+    width = settings.get("wrap_width") or 0  # 0: wrap at the viewport edge
+    if width <= 0:
+        width = view.viewport_extent()[0] / view.em_width()
+    return max(int(width) - TABLE_MARGIN, MIN_COLUMN_WIDTH)
+
+
 def render_tables(view: sublime.View) -> list[tuple[str, int]]:
     """[(phantom html, point)] for every table in the view."""
-    width = sublime.load_settings(SETTINGS_FILE).get("table_wrap_width", DEFAULT_TABLE_WRAP_WIDTH)
-    return [(table_html(lines, int(width or 0)), point) for lines, point in find_tables(view)]
+    limit = table_wrap_limit(view)
+    return [(table_html(lines, limit), point) for lines, point in find_tables(view)]
 
 
 def show_tables(view: sublime.View, tables: list[tuple[str, int]], change_count: int) -> None:
