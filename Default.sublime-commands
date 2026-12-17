@@ -80,15 +80,15 @@
     "command": "oxfmt_buffer",
   },
   {
-    "caption": "Mermaid: Render",
-    "command": "mermaid_render",
+    "caption": "Markdown Preview: Render",
+    "command": "markdown_preview_render",
   },
   {
-    "caption": "Mermaid: Auto Render",
-    "command": "mermaid_auto_render",
+    "caption": "Markdown Preview: Auto Render",
+    "command": "markdown_preview_auto",
   },
   {
-    "caption": "Mermaid: Remove",
-    "command": "mermaid_remove",
+    "caption": "Markdown Preview: Remove",
+    "command": "markdown_preview_remove",
   },
 ]
