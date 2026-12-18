@@ -1,6 +1,7 @@
 {
 	"in_process_packages": [
 	],
+	// See also LanguageServers.sublime-settings
 	"installed_packages": [
 		"A File Icon",
 		"Advanced CSV",
@@ -21,7 +22,6 @@
 		"LSP-rust-analyzer",
 		"LSP-terraform",
 		"LSP-ty",
-		"LSP-typescript",
 		"LSP-yaml",
 		"MarkdownEditing",
 		"MoveTab",

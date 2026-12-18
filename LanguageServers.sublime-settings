@@ -1,32 +1,29 @@
 // Note that for Sublime to pick up changes to PATH they need to be made in ~/.zprofile
 {
-  "taplo-toml": {
+  // `npm install -g tsrs`; we use this for our language server, and also ensure that `typeAware` works for oxlint
+  "tsrs": {
     "enabled": true,
-    // See https://taplo.tamasfe.dev, installed with `brew install taplo`
-    "command": [
-      "/opt/homebrew/bin/taplo",
-      "lsp",
-      "stdio"
-    ],
-    "selector": "source.toml"
+    "command": ["npx", "--no-install", "tsrs", "--lsp", "--stdio"],
+    "selector": "source.ts | source.tsx | source.js | source.jsx",
+  },
+  "oxlint": {
+    // `npm install -g oxlint`
+    "enabled": true,
+    // Executes the local node_modules/.bin/oxlint version automatically if present
+    "command": ["npx", "--no-install", "oxlint", "--lsp"],
+    "selector": "source.js | source.jsx | source.ts | source.tsx",
   },
   "oxfmt": {
     "enabled": true,
-    // Will execute the local node_modules/.bin/oxfmt version automatically if present
-    "command": [
-      "npx",
-      "oxfmt",
-      "--lsp"
-    ],
-    "selector": "source.js | source.jsx | source.ts | source.tsx | source.json | source.yaml | source.toml | source.css | source.scss | source.less | text.html"
+    // `npm install -g oxfmt`
+    "command": ["npx", "--no-install", "oxfmt", "--lsp"],
+    // Executes the local node_modules/.bin/oxfmt version automatically if present
+    "selector": "source.js | source.jsx | source.ts | source.tsx | source.json | source.yaml | source.toml | source.css | source.scss | source.less | text.html",
   },
-  "oxlint": {
+  "taplo-toml": {
     "enabled": true,
-    "command": [
-      "npx",
-      "oxlint",
-      "--lsp"
-    ],
-    "selector": "source.js | source.jsx | source.ts | source.tsx"
-  }
+    // See https://taplo.tamasfe.dev, installed with `brew install taplo`
+    "command": ["/opt/homebrew/bin/taplo", "lsp", "stdio"],
+    "selector": "source.toml",
+  },
 }
