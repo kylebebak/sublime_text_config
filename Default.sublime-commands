@@ -1,5 +1,20 @@
 [
   {
+    "caption": "DateDiff: Today",
+    "command": "date_diff",
+    "args": {
+      "days": 0
+    }
+  },
+  {
+    "caption": "DateDiff: Diff",
+    "command": "prompt_date_diff_days",
+  },
+  {
+    "caption": "DateDiff: Diff Fmt",
+    "command": "prompt_date_diff_fmt",
+  },
+  {
     "caption": "File: Copy Name",
     "command": "copy_file_name",
   },

@@ -8,7 +8,7 @@
 !/snippets
 !/bin
 !/queries
-!*.py
+!/plugins
 !*.sublime-build
 !*.sublime-keymap
 !*.sublime-commands
