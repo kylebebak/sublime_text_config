@@ -20,7 +20,6 @@
 # and these settings files
 !ApplySyntax.sublime-settings
 !bh_core.sublime-settings
-!GitGutter.sublime-settings
 !GitSavvy.sublime-settings
 !LanguageServers.sublime-settings
 !LSP.sublime-settings

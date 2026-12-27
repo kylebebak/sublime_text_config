@@ -2,11 +2,11 @@
   // GENERAL
   {
     "keys": ["super+k", "super+t"],
-    "command": "title_case"
+    "command": "title_case",
   },
   {
     "keys": ["super+shift+d"],
-    "command": "duplicate_line"
+    "command": "duplicate_line",
   },
   {
     "keys": ["ctrl+f"],
@@ -15,13 +15,13 @@
       {
         "key": "setting.is_widget",
         "operator": "equal",
-        "operand": true
-      }
-    ]
+        "operand": true,
+      },
+    ],
   },
   {
     "keys": ["ctrl+option+p"],
-    "command": "show_scope_name"
+    "command": "show_scope_name",
   },
   // Symbols and navigation
   {
@@ -31,124 +31,124 @@
       {
         "key": "setting.requester.response_view",
         "operator": "equal",
-        "operand": false
-      }
-    ]
+        "operand": false,
+      },
+    ],
   },
   {
     "keys": ["super+shift+r"],
-    "command": "goto_symbol_in_project"
+    "command": "goto_symbol_in_project",
   },
   {
     "keys": ["super+shift+minus"],
-    "command": "jump_back"
+    "command": "jump_back",
   },
   {
     "keys": ["super+shift+equals"],
-    "command": "jump_forward"
+    "command": "jump_forward",
   },
   {
     "keys": ["ctrl+alt+i"],
-    "command": "user_reverse_selection"
+    "command": "user_reverse_selection",
   },
   {
     "keys": ["ctrl+alt+m"],
-    "command": "user_merge_selections"
+    "command": "user_merge_selections",
   },
   // LSP
   {
     "keys": ["ctrl+l"],
-    "command": "lsp_hover"
+    "command": "lsp_hover",
   },
   {
     "keys": ["super+shift+e"],
-    "command": "lsp_symbol_definition"
+    "command": "lsp_symbol_definition",
   },
   {
     "keys": ["shift+ctrl+e"],
-    "command": "lsp_symbol_type_definition"
+    "command": "lsp_symbol_type_definition",
   },
   {
     "keys": ["super+l", "super+l"],
-    "command": "lsp_restart_server"
+    "command": "lsp_restart_server",
   },
   {
     "keys": ["super+l", "super+f"],
-    "command": "lsp_format_document"
+    "command": "lsp_format_document",
   },
   {
     "keys": ["super+l", "super+r"],
-    "command": "lsp_document_symbols"
+    "command": "lsp_document_symbols",
   },
   {
     "keys": ["super+l", "super+t"],
-    "command": "lsp_workspace_symbols"
+    "command": "lsp_workspace_symbols",
   },
   {
     "keys": ["super+l", "super+c"],
-    "command": "lsp_call_hierarchy"
+    "command": "lsp_call_hierarchy",
   },
   {
     "keys": ["super+l", "super+e"],
-    "command": "lsp_symbol_references"
+    "command": "lsp_symbol_references",
   },
   // Delete current line
   {
     "keys": ["super+shift+k"],
     "command": "run_macro_file",
     "args": {
-      "file": "Packages/Default/Delete Line.sublime-macro"
-    }
+      "file": "Packages/Default/Delete Line.sublime-macro",
+    },
   },
   {
     "keys": ["super+0"],
-    "command": "focus_side_bar"
+    "command": "focus_side_bar",
   },
   // Multiple cursors
   {
     "keys": ["super+alt+up"],
     "command": "select_lines",
     "args": {
-      "forward": false
-    }
+      "forward": false,
+    },
   },
   {
     "keys": ["super+alt+down"],
     "command": "select_lines",
     "args": {
-      "forward": true
-    }
+      "forward": true,
+    },
   },
   // Aka select all that match this text
   {
     "keys": ["ctrl+alt+enter"],
-    "command": "find_all_under"
+    "command": "find_all_under",
   },
   // Files
   {
     "keys": ["super+alt+r", "super+alt+r"],
-    "command": "reveal_in_side_bar"
+    "command": "reveal_in_side_bar",
   },
   // Auto-pair grave accents around selected text
   {
     "keys": ["`"],
     "command": "insert_snippet",
     "args": {
-      "contents": "`${0:$SELECTION}`"
+      "contents": "`${0:$SELECTION}`",
     },
     "context": [
       {
         "key": "setting.auto_match_enabled",
         "operator": "equal",
-        "operand": true
+        "operand": true,
       },
       {
         "key": "selection_empty",
         "operator": "equal",
         "operand": false,
-        "match_all": true
-      }
-    ]
+        "match_all": true,
+      },
+    ],
   },
   // MULTIPLE COMMANDS; these depend on run_multiple_commands.py
   // Search for text in files
@@ -160,22 +160,22 @@
         {
           "command": "expand_selection",
           "args": {
-            "to": "word"
-          }
+            "to": "word",
+          },
         },
         {
           "command": "slurp_find_string",
-          "context": "window"
+          "context": "window",
         },
         {
           "command": "show_panel",
           "args": {
-            "panel": "find_in_files"
+            "panel": "find_in_files",
           },
-          "context": "window"
-        }
-      ]
-    }
+          "context": "window",
+        },
+      ],
+    },
   },
   // Move up and down multiple lines at a time
   {
@@ -187,13 +187,13 @@
           "command": "move",
           "args": {
             "by": "lines",
-            "forward": false
+            "forward": false,
           },
-          "context": "window"
-        }
+          "context": "window",
+        },
       ],
-      "repetitions": 5
-    }
+      "repetitions": 5,
+    },
   },
   {
     "keys": ["alt+down"],
@@ -204,13 +204,13 @@
           "command": "move",
           "args": {
             "by": "lines",
-            "forward": true
+            "forward": true,
           },
-          "context": "window"
-        }
+          "context": "window",
+        },
       ],
-      "repetitions": 5
-    }
+      "repetitions": 5,
+    },
   },
   {
     "keys": ["shift+alt+up"],
@@ -222,13 +222,13 @@
           "args": {
             "by": "lines",
             "forward": false,
-            "extend": true
+            "extend": true,
           },
-          "context": "window"
-        }
+          "context": "window",
+        },
       ],
-      "repetitions": 5
-    }
+      "repetitions": 5,
+    },
   },
   {
     "keys": ["shift+alt+down"],
@@ -240,13 +240,13 @@
           "args": {
             "by": "lines",
             "forward": true,
-            "extend": true
+            "extend": true,
           },
-          "context": "window"
-        }
+          "context": "window",
+        },
       ],
-      "repetitions": 5
-    }
+      "repetitions": 5,
+    },
   },
   {
     "keys": ["ctrl+alt+super+up"],
@@ -255,11 +255,11 @@
       "commands": [
         {
           "command": "swap_line_up",
-          "context": "window"
-        }
+          "context": "window",
+        },
       ],
-      "repetitions": 5
-    }
+      "repetitions": 5,
+    },
   },
   {
     "keys": ["ctrl+alt+super+down"],
@@ -268,22 +268,22 @@
       "commands": [
         {
           "command": "swap_line_down",
-          "context": "window"
-        }
+          "context": "window",
+        },
       ],
-      "repetitions": 5
-    }
+      "repetitions": 5,
+    },
   },
   // DISABLED BINDINGS
   {
     "keys": ["alt+super+o"],
     // This disables the thoroughly useless insert/overwrite mode, by unbinding `toggle_overwrite` command
-    "command": "noop"
+    "command": "noop",
   },
   // PACKAGES
   {
     "keys": ["ctrl+super+v"],
-    "command": "paste_from_history"
+    "command": "paste_from_history",
   },
   // Evaluate
   {
@@ -293,9 +293,9 @@
       {
         "key": "selection_empty",
         "operator": "equal",
-        "operand": false
-      }
-    ]
+        "operand": false,
+      },
+    ],
   },
   {
     "keys": ["super+alt+enter"],
@@ -306,54 +306,54 @@
           "command": "move_to",
           "args": {
             "extend": false,
-            "to": "bol"
+            "to": "bol",
           },
-          "context": "window"
+          "context": "window",
         },
         {
           "command": "move_to",
           "args": {
             "extend": true,
-            "to": "eol"
+            "to": "eol",
           },
-          "context": "window"
+          "context": "window",
         },
         {
           "command": "evaluate",
-          "context": "window"
-        }
-      ]
+          "context": "window",
+        },
+      ],
     },
     "context": [
       {
         "key": "selection_empty",
         "operator": "equal",
-        "operand": true
-      }
-    ]
+        "operand": true,
+      },
+    ],
   },
   // MoveTab
   {
     "keys": ["super+ctrl+left"],
     "command": "move_tab",
     "args": {
-      "position": "-1"
-    }
+      "position": "-1",
+    },
   },
   {
     "keys": ["super+ctrl+right"],
     "command": "move_tab",
     "args": {
-      "position": "+1"
-    }
+      "position": "+1",
+    },
   },
   // Project Manager
   {
     "keys": ["super+ctrl+o"],
     "command": "project_manager",
     "args": {
-      "action": "new"
-    }
+      "action": "new",
+    },
   },
   // Wrap Lines
   {
@@ -363,26 +363,40 @@
   // GitSavvy
   {
     "keys": ["super+alt+g", "super+alt+g"],
-    "command": "gs_show_status"
+    "command": "gs_show_status",
   },
   {
     "keys": ["super+alt+g", "super+alt+f"],
     "command": "gs_diff",
     "args": {
-      "current_file": true
-    }
+      "current_file": true,
+    },
   },
   {
     "keys": ["super+alt+g", "super+alt+h"],
     "command": "gs_diff",
     "args": {
       "current_file": true,
-      "in_cached_mode": true
-    }
+      "in_cached_mode": true,
+    },
   },
   {
     "keys": ["super+alt+g", "super+alt+i"],
-    "command": "gs_inline_diff"
+    "command": "gs_inline_diff",
+  },
+  {
+    "keys": ["super+shift+option+j"],
+    "command": "gs_navigate_change",
+    "args": {
+      "forward": true,
+    },
+  },
+  {
+    "keys": ["super+shift+option+k"],
+    "command": "gs_navigate_change",
+    "args": {
+      "forward": false,
+    },
   },
   // Copy file path and line number
   {
@@ -398,112 +412,112 @@
       "lines": true,
       "plugin": {
         "type": ["__all__"],
-        "command": "bh_modules.bracketselect"
-      }
-    }
+        "command": "bh_modules.bracketselect",
+      },
+    },
   },
   // Tree-sitter
   {
     "keys": ["ctrl+alt+/"],
-    "command": "user_tree_sitter_select_ancestor"
+    "command": "user_tree_sitter_select_ancestor",
   },
   {
     "keys": ["ctrl+alt+up"],
-    "command": "user_expand_selection"
+    "command": "user_expand_selection",
   },
   {
     "keys": ["ctrl+alt+down"],
-    "command": "tree_sitter_select_descendant"
+    "command": "tree_sitter_select_descendant",
   },
   {
     "keys": ["ctrl+alt+left"],
     "command": "tree_sitter_select_sibling",
     "args": {
-      "forward": false
+      "forward": false,
     },
     "context": [
       {
         "key": "setting.requester.response_view",
         "operator": "equal",
-        "operand": false
-      }
-    ]
+        "operand": false,
+      },
+    ],
   },
   {
     "keys": ["ctrl+alt+shift+left"],
     "command": "tree_sitter_select_sibling",
     "args": {
       "forward": false,
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+right"],
     "command": "tree_sitter_select_sibling",
     "args": {
-      "forward": true
+      "forward": true,
     },
     "context": [
       {
         "key": "setting.requester.response_view",
         "operator": "equal",
-        "operand": false
-      }
-    ]
+        "operand": false,
+      },
+    ],
   },
   {
     "keys": ["ctrl+alt+shift+right"],
     "command": "tree_sitter_select_sibling",
     "args": {
       "forward": true,
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+,"],
     "command": "tree_sitter_select_cousins",
     "args": {
-      "which": "previous"
-    }
+      "which": "previous",
+    },
   },
   {
     "keys": ["ctrl+alt+."],
     "command": "tree_sitter_select_cousins",
     "args": {
-      "which": "next"
-    }
+      "which": "next",
+    },
   },
   {
     "keys": ["ctrl+alt+shift+,"],
     "command": "tree_sitter_select_cousins",
     "args": {
       "which": "previous",
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+shift+."],
     "command": "tree_sitter_select_cousins",
     "args": {
       "which": "next",
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+;"],
     "command": "tree_sitter_select_cousins",
     "args": {
       "which": "previous",
-      "same_text": true
-    }
+      "same_text": true,
+    },
   },
   {
     "keys": ["ctrl+alt+'"],
     "command": "tree_sitter_select_cousins",
     "args": {
       "which": "next",
-      "same_text": true
-    }
+      "same_text": true,
+    },
   },
   {
     "keys": ["ctrl+alt+shift+;"],
@@ -511,8 +525,8 @@
     "args": {
       "which": "previous",
       "same_text": true,
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+shift+'"],
@@ -520,24 +534,24 @@
     "args": {
       "which": "next",
       "same_text": true,
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+["],
     "command": "tree_sitter_select_cousins",
     "args": {
       "which": "previous",
-      "same_types": false
-    }
+      "same_types": false,
+    },
   },
   {
     "keys": ["ctrl+alt+]"],
     "command": "tree_sitter_select_cousins",
     "args": {
       "which": "next",
-      "same_types": false
-    }
+      "same_types": false,
+    },
   },
   {
     "keys": ["ctrl+alt+shift+["],
@@ -545,8 +559,8 @@
     "args": {
       "which": "previous",
       "same_types": false,
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+shift+]"],
@@ -554,23 +568,23 @@
     "args": {
       "which": "next",
       "same_types": false,
-      "extend": true
-    }
+      "extend": true,
+    },
   },
   {
     "keys": ["ctrl+alt+x"],
     "command": "tree_sitter_select_cousins",
     "args": {
-      "which": "all"
-    }
+      "which": "all",
+    },
   },
   {
     "keys": ["ctrl+alt+c"],
     "command": "tree_sitter_select_cousins",
     "args": {
       "which": "all",
-      "same_text": true
-    }
+      "same_text": true,
+    },
   },
   // Like find_next and find_prev, but case-sensitive, and for node of same type
   {
@@ -580,8 +594,8 @@
       "which": "previous",
       "same_types_depth": 2,
       "same_text": true,
-      "same_depth": false
-    }
+      "same_depth": false,
+    },
   },
   {
     "keys": ["ctrl+alt+g"],
@@ -590,16 +604,16 @@
       "which": "next",
       "same_types_depth": 2,
       "same_text": true,
-      "same_depth": false
-    }
+      "same_depth": false,
+    },
   },
   {
     "keys": ["ctrl+alt+n"],
-    "command": "tree_sitter_show_node_under_selection"
+    "command": "tree_sitter_show_node_under_selection",
   },
   {
     "keys": ["ctrl+alt+b"],
-    "command": "user_tree_sitter_show_breadcrumbs"
+    "command": "user_tree_sitter_show_breadcrumbs",
   },
   {
     "keys": ["super+r"],
@@ -608,79 +622,79 @@
       {
         "key": "setting.requester.response_view",
         "operator": "equal",
-        "operand": false
+        "operand": false,
       },
       {
         "key": "selector",
         "operator": "not_equal",
-        "operand": "source.requester"
+        "operand": "source.requester",
       },
       // TODO: refine default symbol indexing queries for Rust and Go
       {
         "key": "selector",
         "operator": "not_equal",
-        "operand": "source.rust"
+        "operand": "source.rust",
       },
       {
         "key": "selector",
         "operator": "not_equal",
-        "operand": "source.go"
+        "operand": "source.go",
       },
-    ]
+    ],
   },
   {
     "keys": ["ctrl+alt+r"],
     "command": "user_tree_sitter_goto_symbol",
-    "args": {"force_user_queries": true},
+    "args": { "force_user_queries": true },
     "context": [
       {
         "key": "setting.requester.response_view",
         "operator": "equal",
-        "operand": false
+        "operand": false,
       },
       {
         "key": "selector",
         "operator": "not_equal",
-        "operand": "source.requester"
+        "operand": "source.requester",
       },
-    ]
+    ],
   },
   // Folding
   {
     "keys": ["ctrl+["],
-    "command": "fold"
+    "command": "fold",
   },
   {
     "keys": ["ctrl+]"],
-    "command": "unfold"
+    "command": "unfold",
   },
   {
     "keys": ["alt+["],
     "command": "fold_by_level",
     "args": {
-      "level": 1
-    }
+      "level": 1,
+    },
   },
   {
     "keys": ["alt+]"],
-    "command": "unfold_all"
+    "command": "unfold_all",
   },
   // Requester
   {
     "keys": ["ctrl+h"],
-    "command": "requester_history"
+    "command": "requester_history",
   },
   // Open URL
   {
     "keys": ["ctrl+alt+u"],
     "command": "open_url",
     "args": {
-      "show_menu": false
-    }
+      "show_menu": false,
+    },
   },
   {
     "keys": ["super+ctrl+alt+f"],
-    "command": "oxfmt_buffer"
+    "command": "oxfmt_buffer",
   },
   // MarkdownEditing
   // For links no need to add anything, just look at "MarkdownEditing: New Inline Link" in command palette
@@ -693,8 +707,8 @@
         "key": "selector",
         "operator": "equal",
         "operand": "text.html.markdown & (markup.list | markup.quote)",
-        "match_all": true
-      }
-    ]
-  }
+        "match_all": true,
+      },
+    ],
+  },
 ]
