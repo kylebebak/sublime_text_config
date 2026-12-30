@@ -366,18 +366,21 @@
     "command": "gs_show_status",
   },
   {
+    "keys": ["super+alt+g", "super+alt+c"],
+    "command": "gs_show_commit",
+    "args": {
+      "commit_hash": "HEAD",
+    },
+  },
+  {
     "keys": ["super+alt+g", "super+alt+f"],
     "command": "gs_diff",
-    "args": {
-      "current_file": true,
-    },
   },
   {
     "keys": ["super+alt+g", "super+alt+h"],
     "command": "gs_diff",
     "args": {
       "current_file": true,
-      "in_cached_mode": true,
     },
   },
   {
@@ -388,14 +391,14 @@
     "keys": ["super+shift+option+j"],
     "command": "gs_navigate_change",
     "args": {
-      "forward": true,
+      "forward": false,
     },
   },
   {
     "keys": ["super+shift+option+k"],
     "command": "gs_navigate_change",
     "args": {
-      "forward": false,
+      "forward": true,
     },
   },
   // Copy file path and line number
