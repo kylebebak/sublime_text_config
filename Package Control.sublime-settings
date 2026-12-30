@@ -10,7 +10,6 @@
 		"ChannelRepositoryTools",
 		"Dockerfile Syntax Highlighting",
 		"FileDiffs",
-		"FileHistory",
 		"INI",
 		"LSP",
 		"LSP-bash",

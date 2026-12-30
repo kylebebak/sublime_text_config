@@ -355,6 +355,14 @@
       "action": "new",
     },
   },
+  // plugins/file_history.py
+  {
+    "keys": ["super+option+t"],
+    "command": "open_recently_closed_file",
+    "args": {
+      "current_project_only": true,
+    },
+  },
   // Wrap Lines
   {
     "keys": ["alt+w"],

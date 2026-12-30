@@ -15,6 +15,21 @@
     "command": "prompt_date_diff_fmt",
   },
   {
+    "caption": "File History: Open recently closed file… (Current Project)",
+    "command": "open_recently_closed_file",
+  },
+  {
+    "caption": "File History: Open recently closed file… (All Projects)",
+    "command": "open_recently_closed_file",
+    "args": {
+      "current_project_only": false
+    }
+  },
+  {
+    "caption": "File History: Reset file history (DELETE ALL)",
+    "command": "reset_file_history",
+  },
+  {
     "caption": "File: Copy Name",
     "command": "copy_file_name",
   },
