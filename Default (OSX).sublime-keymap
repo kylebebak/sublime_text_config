@@ -692,6 +692,10 @@
   },
   // Requester
   {
+    "keys": ["ctrl+r"],
+    "command": "requester"
+  },
+  {
     "keys": ["ctrl+h"],
     "command": "requester_history",
   },
